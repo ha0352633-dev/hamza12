@@ -1,0 +1,111 @@
+body{
+  background-color: #001;
+  display: flex;
+}
+*{
+  padding: 0;
+  margin: 0;
+  color:white;
+  font-family: sans-serif;
+}
+.menu{
+
+  background-color:rgb(14, 14, 58);
+  width: 8%;
+  height: 100vh;
+transition: .5s;
+border-radius: 10px;
+}
+.menu ul li a{ 
+  display: block;
+text-decoration: none;
+
+padding: 20px;
+margin: 10px;
+border-radius: 15px;
+transition: .5s;
+
+}
+.menu ul li a:hover{
+  background-color: white;
+  color: black;
+  
+}
+.menu:hover{
+  width: 20%;
+}
+.div1{
+  width: 100%;
+  height: 100vh;
+}
+.div1 a{
+display: block;
+background-color: blue;
+padding: 10px;
+border-radius: 25px;
+
+}
+.li2 a{
+  font-size: xx-large;
+  text-decoration: none;
+  transition: .5s;
+  margin-left: 10px;
+
+  
+  gap: 40px;
+}
+.li2 a:hover{
+background-color: green;
+}
+ul{
+  list-style: none;
+}
+.li1 a{
+  background-color: rgb(14, 14, 58);
+  height: 100px;
+ border-radius: 20px;
+ padding: 10px;
+ margin: 10px;
+ transition: .5s;
+ text-decoration: none;
+ font-size: xx-large;
+ align-self: center;
+ padding-left:44% ;
+}
+.li1 a:hover{
+  background-color: white;
+  color: black;
+}
+.ro1 a{
+text-decoration: none;
+font-size: larger;
+padding-left: 41%;
+transition: .5s;
+}
+.ro1 a:hover{
+  background-color: green;
+
+}
+.ro a{
+  background-color: rgb(14, 14, 58);
+  padding-left: 41%;
+  font-size: larger
+  ;
+  text-decoration: none;
+transition: .5s;
+}
+.ro a:hover{
+  background-color: white;
+  color: black;
+}
+img{
+  mix-blend-mode: multiply;
+width: 50px;
+
+}
+.a1 a{
+  background-color: green;
+  display: block;
+  width: 50px;
+  transition: .5s;
+}
